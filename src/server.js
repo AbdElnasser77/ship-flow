@@ -16,3 +16,17 @@ server.on("error", (error) => {
   }
   process.exit(1);
 });
+
+// 1.take the req,
+// 2. extract its body.
+// 3. hash the password and save it
+// 4. in login compare it.
+// 5. if yes create the access token and refresh token and then send them both
+
+// in endpoints
+// token = req.headers['authorization']?.split('')[1]; ?
+
+// try & catch and verify the jwt is correct.
+// jwt.verify(token,access_secret);
+
+// jwt.sign(payload, secret , expiry)
